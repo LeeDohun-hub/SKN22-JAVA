@@ -1,0 +1,168 @@
+.about-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.about-page h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.about-page hr {
+  border: none;
+  border-top: 2px solid #e0e0e0;
+  margin: 20px 0 30px 0;
+}
+
+.about-content {
+  line-height: 1.8;
+}
+
+.about-section {
+  margin-bottom: 40px;
+}
+
+.about-section h2 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+  font-size: 24px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.about-section h3 {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 22px;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 10px;
+}
+
+.about-section h4 {
+  color: #666;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.about-section p {
+  color: #666;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.about-section a {
+  color: #4CAF50;
+  text-decoration: none;
+}
+
+.about-section a:hover {
+  text-decoration: underline;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #666;
+  font-size: 16px;
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+.feature-list strong {
+  color: #333;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.team-member {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+}
+
+.team-member h4 {
+  margin-top: 0;
+  color: #4CAF50;
+  font-size: 18px;
+}
+
+.team-member ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+.team-member li {
+  padding: 6px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.team-member li:before {
+  content: "- ";
+  color: #4CAF50;
+  margin-right: 5px;
+}
+
+.tech-stack {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.tech-item {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid #4CAF50;
+}
+
+.tech-item h4 {
+  margin-top: 0;
+  color: #4CAF50;
+}
+
+.tech-item ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+.tech-item li {
+  padding: 8px 0;
+  color: #666;
+  font-size: 15px;
+}
+
+.tech-item li:before {
+  content: "▸ ";
+  color: #4CAF50;
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+.info-box {
+  background-color: #e8f5e9;
+  border-left: 4px solid #4CAF50;
+  padding: 15px 20px;
+  border-radius: 4px;
+  color: #2e7d32;
+  font-size: 16px;
+  margin-top: 10px;
+}
+

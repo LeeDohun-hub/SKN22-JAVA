@@ -1,0 +1,184 @@
+.parts-page {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.parts-page h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.info-message {
+  background-color: #e3f2fd;
+  border-left: 4px solid #2196F3;
+  padding: 12px 16px;
+  border-radius: 4px;
+  color: #1565c0;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.parts-page hr {
+  border: none;
+  border-top: 2px solid #e0e0e0;
+  margin: 20px 0 30px 0;
+}
+
+.parts-container {
+  margin-top: 20px;
+}
+
+.parts-selector {
+  margin-bottom: 20px;
+}
+
+.parts-selector label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #555;
+  font-size: 16px;
+}
+
+.part-select {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.part-select:hover {
+  border-color: #4CAF50;
+}
+
+.part-select:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.divider {
+  margin: 30px 0;
+  border-top: 1px solid #e0e0e0;
+}
+
+.parts-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.part-image-section,
+.part-description-section {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.part-image-section h3,
+.part-description-section h3 {
+  color: #4CAF50;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.image-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  background-color: #f8f9fa;
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+}
+
+.image-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+.placeholder-icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.image-placeholder p {
+  margin: 8px 0;
+  color: #6c757d;
+  font-size: 16px;
+}
+
+.placeholder-hint {
+  font-size: 14px !important;
+  color: #868e96 !important;
+  font-style: italic;
+}
+
+.no-image {
+  background-color: #f0f0f0;
+  padding: 40px;
+  text-align: center;
+  border-radius: 8px;
+  color: #999;
+}
+
+.part-description {
+  font-size: 17px;
+  line-height: 1.6;
+  color: #666;
+}
+
+.part-description.default {
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+}
+
+.part-description p {
+  margin: 12px 0;
+}
+
+.part-description strong {
+  color: #333;
+  font-weight: bold;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .parts-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .part-select {
+    max-width: 100%;
+  }
+}
